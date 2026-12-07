@@ -1,0 +1,12 @@
+# Never commit secrets
+.env
+.env.*
+!.env.example
+*cookies*.txt
+client_secret*.json
+token*.json
+credentials*.json
+*.pem
+*.key
+id_rsa
+id_ed25519
